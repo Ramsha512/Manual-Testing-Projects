@@ -2,8 +2,9 @@
 Testing login form
 
 Id	Test case
-	Positive test cases
-	Positive test cases verify that the Login page behaves correctly with valid inputs.
+
+	Positive test cases 
+	positive test cases verify that the login page behaves correctly with valid input details
 1	Test logging in with a valid username and password
 2	Test logging in with using uppercase alphabets in username
 3	Test logging with username that contains spaces in username
