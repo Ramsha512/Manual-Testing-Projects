@@ -41,4 +41,4 @@ Id	Test case
 36	Test logging in with a username that has not been previously registered and a special character-only password	
 37	Test logging in with a username that has been previously registered and a password that contains only numbers	
 38	Test logging in with a username that has not been previously registered and a password that contains only numbers	
-39	Test logging in with a username that has been previously registered and a password that	
+39	Test logging in with a username that has been previously registered and a password that
