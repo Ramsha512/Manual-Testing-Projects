@@ -1,43 +1,39 @@
 # Manual-Testing-Projects
 Testing login form
 
-Id	Test case	
-1	Test logging in with a valid username and password	
-2	Test logging in with an invalid username and valid password	
-3	Test logging in with a valid username and invalid password	
-4	Test logging in with an invalid username and invalid password	
-5	Test logging in with a blank username and valid password	
-6	Test logging in with a valid username and blank password	
-7	Test logging in with a blank username and blank password	
-8	Test logging in with a special character-only username and valid password	
-9	Test logging in with a valid username and special character-only password	
-10	Test logging in with a special character-only username and special character-only password	
-11	Test logging in with a username that contains only numbers and a valid password	
-12	Test logging in with a valid username and a password that contains only numbers	
-13	Test logging in with a username that contains only numbers and a password that contains only numbers	
-14	Test logging in with a username that contains a mix of alphanumeric characters and a valid password	
-15	Test logging in with a valid username and a password that contains a mix of alphanumeric characters	
-16	Test logging in with a username that contains a mix of alphanumeric characters and a password that contains a mix of alphanumeric characters	
-17	Test logging in with a username that contains uppercase and lowercase letters and a valid password	
-18	Test logging in with a valid username and a password that contains uppercase and lowercase letters	
-19	Test logging in with a username that contains uppercase and lowercase letters and a password that contains uppercase and lowercase letters	
-20	Test logging in with a long username (over 30 characters) and a valid password	
-21	Test logging in with a valid username and a long password (over 30 characters)	
-22	Test logging in with a long username (over 30 characters) and a long password (over 30 characters)	
-23	Test logging in with a username that contains spaces and a valid password	
-24	Test logging in with a valid username and a password that contains spaces	
-25	Test logging in with a username that contains spaces and a password that contains spaces	
-26	Test logging in with a username that contains international characters (e.g. accents, umlauts) and a valid password	
-27	Test logging in with a valid username and a password that contains international characters (e.g. accents, umlauts)	
-28	Test logging in with a username that contains international characters (e.g. accents, umlauts) and a password that contains international characters (e.g. accents, umlauts)	
-29	Test logging in with a username that has been previously registered and a valid password	
-30	Test logging in with a username that has not been previously registered and a valid password	
-31	Test logging in with a username that has been previously registered and an invalid password	
-32	Test logging in with a username that has not been previously registered and an invalid password	
-33	Test logging in with a username that has been previously registered and a blank password	
-34	Test logging in with a username that has not been previously registered and a blank password	
-35	Test logging in with a username that has been previously registered and a special character-only password	
-36	Test logging in with a username that has not been previously registered and a special character-only password	
-37	Test logging in with a username that has been previously registered and a password that contains only numbers	
-38	Test logging in with a username that has not been previously registered and a password that contains only numbers	
-39	Test logging in with a username that has been previously registered and a password that
+Id	Test case
+	Positive test cases
+	Positive test cases verify that the Login page behaves correctly with valid inputs.
+1	Test logging in with a valid username and password
+2	Test logging in with using uppercase alphabets in username
+3	Test logging with username that contains spaces in username
+4	Test logging with password that contains spaces in password
+5	Test logging in with a username that has been previously registered and a valid password
+6	Verify user redirection after successful login.
+7	Verify mandatory field validation.
+8	Verify error messages visibility
+9	Verify sign in button functionality
+10	Successful login with “Remember Me” selected.
+11	Login with mixed-case username.
+12	Login with special characters in the username (e.g., @, #, $).
+13	Login using social media accounts (if supported).
+14	Login after password reset using the new password.
+15	Login across different browsers (Chrome, Firefox, Edge, etc.).
+	
+	
+	Negative test cases
+	
+	Negative test cases check how the Login page handles invalid or unexpected input.
+16	Test logging in with a invalid password and valid username
+17	Test logging in with a empty username and password
+18	Test logging in with a empty password
+19	Test logging in with a empty username
+20	Password not meeting strength requirements.
+21	Login after session timeout.
+22	Dashboard or actual website not accessible with url link 
+23	Failed CAPTCHA validation.
+24	Excessively long usernames or passwords.
+25	Expired or deactivated account.
+	
+	
+	
